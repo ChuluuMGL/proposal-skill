@@ -38,6 +38,9 @@ jobs:
       - name: Python scripts compile
         run: python3 -m py_compile scripts/*.py
 
+      - name: Unit tests
+        run: python3 -B -m unittest discover -s tests
+
       - name: Node scripts parse
         run: |
           set -euo pipefail

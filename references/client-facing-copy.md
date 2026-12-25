@@ -1,5 +1,7 @@
 # Client-Facing Copy Review
 
+When the user says “一眼 AI”, “凭什么” or “像套模板”, first find the unsupported step with [pitch-reasoning](pitch-reasoning.md). Test whether the proposed action would change. Edit only within authorized scope. For a review, report the gap. Protect any mandated wording.
+
 ## Scan and repair
 
 | Failure | Typical signal | Repair |

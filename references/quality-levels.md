@@ -1,6 +1,6 @@
 # Three-Layer Acceptance Reports
 
-Do not merge these reports. Copy the templates below into the final-polish folder and state the exact inspection scope.
+Keep these findings separate and state the exact inspection scope. Use the templates below for requested final-polish reports. During a read-only review, return findings without writing files.
 
 ## Technical QA
 
@@ -27,6 +27,10 @@ Do not merge these reports. Copy the templates below into the final-polish folde
 - Story-map and chapter-transition conclusion:
 - Client-facing copy conclusion:
 - Evidence, KPI, budget/scope/ownership boundary conclusion:
+- Strongest alternative and evidence for preferring this choice:
+- Written coverage vs live proof:
+- Listener test (human / simulated first read / self-check / not run), version, unaided takeaway and doubt:
+- Estimated duration vs actual rehearsal, playback and Q&A:
 - Remaining commercial exceptions:
 
 ## Delivery status rule
@@ -34,5 +38,5 @@ Do not merge these reports. Copy the templates below into the final-polish folde
 | Combination | Allowed handoff label |
 |---|---|
 | Technical passed; visual/commercial not reviewed | `技术通过，待视觉/商业复核` |
-| All passed | `客户可交付版` |
+| All applicable document checks passed | `客户可交付版` for files only. State the separate rehearsal status. |
 | Any failed | `待确认版` or `blocked` with named issue |

@@ -7,6 +7,19 @@ reconstructed from git history (`skill.json` version bumps and existing tags).
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-26
+
+### Changed
+
+- Start competitive pitches with the buyer's decision and the strongest realistic alternative. Follow comparison requirements in the brief and avoid arbitrary competitor counts or assumed scoring weights.
+- Keep one main argument in the timed talk and separate it from the full written submission. Pair memorable examples with evidence and make service conditions explicit.
+- Confirm only open choices in guided mode. Automatic drafting checks the argument and visual samples internally, preserves prior decisions and respects explicit review requests.
+
+### Added
+
+- First-read and debrief guidance for testing what an audience can recall, verify and still question.
+- Optional offline blind comparison with four fictional briefs, reversed reading order and independent verdicts. CI runs the packaging and decoding tests.
+
 ## [0.6.0] - 2026-10-24
 
 ### Changed

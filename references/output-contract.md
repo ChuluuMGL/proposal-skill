@@ -1,6 +1,6 @@
 # Output Contract
 
-A proposal deliverable = a **deck** + a **presenter script (`.md`)**. The deck has three first-class formats — pick by use case and runtime capability, never by default:
+For full creation the default is a **deck** with a **presenter script (`.md`)** unless declined. The deck has three first-class formats — pick by use case and runtime capability, never by default:
 
 | Format | Deliver when | Requires |
 |---|---|---|
@@ -12,24 +12,24 @@ Never silently swap formats. If the user asked for PPTX but only HTML/PDF is pro
 
 Full creation includes the presenter script `.md` and unresolved inputs unless the user declines them. For narrow edits synchronize affected sections rather than rebuilding unrelated deliverables.
 
-For any brief / tender / RFP response, a **Brief Compliance Matrix** (`references/brief-compliance.md`) is also required — a table mapping every brief requirement to the slide + proof that addresses it. If even an HTML deck is not possible, fall back to blueprint / copy-and-script / template-spec per `runtime-compatibility.md` and label the package accordingly.
+For a formal brief, maintain an internal [requirements and evidence map](brief-compliance.md). Include a client appendix only if requested or required. When a formal tender also includes a tightly timed live presentation, deliver a concise stage deck separate from the full written compliance pack rather than merging both into one oversized presentation. A logic review or debrief produces findings, without a default deck or script. If even an HTML deck is not possible, fall back to blueprint / copy-and-script / template-spec per `runtime-compatibility.md` and label the package accordingly.
 
 ## Delivery State Contract
 
-Every output must state its current delivery state. This prevents fast daily drafts from being mistaken for client-ready delivery.
+For deck work, state the current delivery state. This prevents fast daily drafts from being mistaken for client-ready delivery.
 
 | State | What may be delivered | Must not claim |
 |---|---|---|
 | `结构草稿` | brief audit, winning thesis, section flow, page plan, proof-object plan | that a deck exists |
 | `可编辑初稿` | first deck/copy/script draft with assumptions marked | final accuracy, final visual QA, or client-ready status |
 | `待确认版` | deck and script exist but key information, source proof, budget, case data, or visual/open QA is incomplete | client-ready status |
-| `客户可交付版` | requested deck format, same-name script, accepted assumptions, QA evidence, and unresolved limits clearly stated | hidden unknowns or unchecked PPTX/render status |
+| `客户可交付版` | requested deck format, script if in scope, accepted assumptions, QA evidence, and unresolved limits clearly stated | hidden unknowns or unchecked PPTX/render status |
 
 Fast mode usually produces `结构草稿` or `可编辑初稿`. It can produce `待确认版` when files exist but data or QA is incomplete. It should not produce `客户可交付版` unless the user asked for final delivery and all relevant gates pass.
 
 ## Handoff Consistency Contract
 
-The final user-facing summary, same-name presenter script, and actual QA logs must agree.
+For deliverables in scope, keep the final summary, presenter script if included and actual QA logs consistent. During a read-only review, flag mismatches without editing files.
 
 - If the final response says a check was completed, the presenter script's `Delivery QA` block must say the same check is completed, including any warning or limitation.
 - If the presenter script still says `待运行`, `pending`, or equivalent for PPTX/render QA, the final response must not claim those checks passed.
@@ -48,7 +48,7 @@ If the user specifies a folder, use it. Otherwise create an `outputs/` folder un
 
 ## Deck Content Contract
 
-The deck must include, unless the user asks for a different format:
+Choose from this planning menu according to the brief. It is neither a required outline nor a prescribed sequence. Respect mandatory requirements and the agreed scope.
 
 1. Winning thesis
 2. Chapter structure
@@ -65,7 +65,7 @@ The deck must include, unless the user asks for a different format:
 13. Proof/case/evidence pages
 14. Closing recommendation and next steps
 
-For lightweight proposals, combine items, but do not omit the commercial logic.
+Keep the deciding evidence near the recommendation. Omit irrelevant items and put supporting detail where the reviewer will look for it.
 
 ## HTML Contract
 

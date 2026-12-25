@@ -1,10 +1,10 @@
 # Page Types and Proof Objects
 
-Use this as a page-planning library. Every proposal slide needs a page purpose and a proof object.
+Use this as a page-planning library. Every page needs a purpose. Substantive claims need support. Navigation, silent transitions and closings need no decorative evidence.
 
-## Required Planning Fields
+## Planning Fields
 
-For each slide, plan:
+Use fields relevant to the slide:
 
 - `slide_no`
 - `title`: precise subject or evidenced conclusion
@@ -31,13 +31,13 @@ Purpose: prove the team understood the real decision criteria.
 
 Proof object: table mapping `client requirement -> our interpretation -> proposal response -> evidence/slide`.
 
-Use early. Do not merely restate the brief.
+Keep the mapping internal unless requested or required. Show which choice follows from the brief.
 
 ### Decision Standards
 
 Purpose: define how the client should judge the proposal.
 
-Proof object: 3-5 criteria with why each matters.
+Use the stated criteria and explain the decisive difference. With no rubric, discuss genuine buyer questions without inventing a number or weights.
 
 Examples: business fit, platform judgment, execution certainty, budget clarity, measurable outcomes, risk control.
 

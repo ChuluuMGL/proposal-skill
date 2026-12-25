@@ -8,11 +8,17 @@
 中文 | [English](./README.md)
 
 [![Skill](https://img.shields.io/badge/AI%20Skill-proposal-0E5E43)](./SKILL.md)
-[![Version](https://img.shields.io/badge/version-0.6.0-green)](./skill.json)
+[![Version](https://img.shields.io/badge/version-0.7.0-green)](./skill.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](./LICENSE)
 [![QA](https://img.shields.io/badge/QA-audited%20deck-0E5E43)](./scripts/audit_proposal_pptx.py)
 [![Workflow](https://img.shields.io/badge/workflow-stage--gated-purple)](./references/workflow.md)
 [![by Chuluu](https://img.shields.io/badge/by-Chuluu-0E5E43)](https://github.com/ChuluuMGL)
+
+### 0.7.0 新增能力
+
+- [比稿策略](references/pitch-reasoning.md)从客户真正要做的选择出发。标书指定了竞品和数量就按要求核对，否则优先比较最有说服力的替代方案，包括维持现状。
+- 限时讲标稿与书面应标材料分开准备。用[离线盲评](examples/pitch-review/README.md)检查第一次读稿的人记住了什么、还有哪些疑问。
+- [分步制作](references/workflow.md)只确认还没定下来的选择。直接生成时，技能自行检查主线和视觉方向，标明假设后继续制作。
 
 ### 0.6.0 新增能力
 
@@ -96,6 +102,8 @@
 
 ## 工作流程
 
+比稿前先看[客户凭什么选你](./references/pitch-reasoning.md)。核对高档要求，找一条会改变方案的客户事实，拿出买方能当场检验的样例。团队词典适合帮你提问，具体判断还要向本项目求证。讲标时先听未经提示的复述，再查书面响应。用[两稿盲评](./examples/pitch-review/README.md)检验改动，保留分歧与反例。
+
 这个 Skill 采用专业提案生产中常见的阶段化工作流：
 
 | 阶段 | 检查门 | 产物 |
@@ -108,8 +116,8 @@
 | 5. 逐字稿 | 撰写提案逻辑和逐页讲述话术。 | `.md` 逐字稿 |
 | 6. 最终 QA | 检查逻辑、证据、视觉、预算、KPI 和风险。 | 可交付文件包 |
 
-默认模式是 `guided`：Agent 会先输出提案蓝图，等待确认后再生成 deck。
-如果你要求“直接生成”，它会进入 `auto` 模式，并把缺失信息标注为“待确认”。
+默认使用 `guided` 模式，先给出蓝图，只就未定的选择请你确认。
+如果你要求“直接生成”，它会进入 `auto` 模式，沿用已确认的决定，并把缺失信息标注为“待确认”。
 
 ---
 
@@ -139,7 +147,7 @@ python3 scripts/audit_proposal_pptx.py assets/minimal-proposal-template.pptx --t
 
 | 模式 | 适用情况 | 行为 |
 |---|---|---|
-| `guided` | 需要先确认策略和结构。 | 先输出审计和蓝图，确认后再做 deck。 |
+| `guided` | 需要先确认策略和结构。 | 先输出审计和蓝图，只就未定的选择请你确认。 |
 | `auto` | 需要快速得到完整初稿。 | 直接生成完整 deck（`.pptx`、`.html` 或 `.pdf`）和逐字稿，假设项明确标注。 |
 | `edit` | 已有 PPTX 需要优化。 | 保留原视觉系统，除非你要求重新设计。 |
 | `audit` | 只需要审阅或诊断。 | 输出问题、风险和修改建议，不生成新 PPT。 |
@@ -179,7 +187,7 @@ python3 scripts/audit_proposal_pptx.py assets/minimal-proposal-template.pptx --t
 
 ## 提案路线
 
-这个 Skill 不会把所有提案塞进同一套模板，而是根据 brief 选择主路线：
+先遵守客户指定的顺序，再按实际决策选用或组合以下参考路线。
 
 | 路线 | 适合项目 |
 |---|---|
@@ -210,6 +218,13 @@ python3 scripts/audit_proposal_pptx.py assets/minimal-proposal-template.pptx --t
 | [`references/output-contract.md`](./references/output-contract.md) | PPTX 和逐字稿的输出格式要求。 |
 | [`references/runtime-compatibility.md`](./references/runtime-compatibility.md) | Agent 兼容性、PPTX 后端要求和降级路径。 |
 | [`references/quality-check.md`](./references/quality-check.md) | 交付前 QA 清单和常见失败模式。 |
+| [`references/pitch-reasoning.md`](./references/pitch-reasoning.md) | 比稿读题、客户证据、试讲与复盘。 |
+| [`examples/pitch-review/README.md`](./examples/pitch-review/README.md) | 两稿盲评方法与使用范围。 |
+| [`examples/pitch-review/briefs.json`](./examples/pitch-review/briefs.json) | 四道虚构简报。 |
+| [`examples/pitch-review/task.txt`](./examples/pitch-review/task.txt) | 独立写稿要求。 |
+| [`examples/pitch-review/checks.json`](./examples/pitch-review/checks.json) | 第二遍读稿才看的判断依据。 |
+| [`scripts/blind_pitch_review.py`](./scripts/blind_pitch_review.py) | 生成对调顺序的匿名稿，保留两位评审各自的判断。 |
+| [`tests/test_blind_pitch_review.py`](./tests/test_blind_pitch_review.py) | 盲评脚本测试。 |
 | [`scripts/audit_proposal_pptx.py`](./scripts/audit_proposal_pptx.py) | 客观交付质检 —— 校验 pptx、页数、占位符泄漏和逐字稿对齐。 |
 | [`assets/minimal-proposal-template.pptx`](./assets/minimal-proposal-template.pptx) | 中性 fallback PowerPoint 模板。 |
 | [`assets/demo/`](./assets/demo) | 三套风格家族的渲染概念图（见顶部 Demo）。 |
@@ -260,10 +275,10 @@ git clone https://github.com/ChuluuMGL/proposal-skill.git \
 用 $proposal 根据下面 brief 做一份商业提案。
 
 先不要生成 deck。请先输出：
-1. Brief 审计 + 合规矩阵（逐条拆出评分项，标权重和来源）
+1. Brief 审计 + 合规矩阵（逐条标出评分项、出处和原文给定的权重）
 2. 赢标主张
 3. 章节结构
-4. 逐页标题、proof object，以及每页对应哪条 brief 要求
+4. 逐页标题、支持依据、影响哪项决策及为什么接着讲下一页
 5. 视觉系统卡（颜色/字体/图表/模块/拒绝规则）
 6. 需要我确认的问题
 
@@ -277,7 +292,7 @@ brief:
 用 $proposal 直接根据下面 brief 产出：
 1. 最适合当前 runtime 的提案 deck（有 PPTX 后端则 .pptx，否则 .html）
 2. 同名 Markdown 逐字稿
-3. Brief 合规矩阵（作为附录）
+3. 内部核对标书响应，另测关键取舍能否被首次听众复述
 
 要求：自动判断类型和页数；缺失信息标待确认；不编造数据；先出视觉系统卡再绘制页面；交付前跑合规闸门。
 brief:
@@ -291,7 +306,7 @@ brief:
 ## 设计原则
 
 - 从客户的业务问题出发，而不是从服务商的服务清单出发。
-- 每页只表达一个判断，并且必须有一个 proof object。
+- 每页承担一个明确任务。实质主张要有依据，转场保持简洁。
 - 页面标题直接说明内容，按需要选择具体主题或有依据的结论，不强行写口号。
 - 把推理、讲述逻辑和口播放进逐字稿，不把长段解释塞进 PPT 页面。
 - 不编造数据、案例、奖项、平台权限、报价或效果结果。
@@ -381,5 +396,5 @@ MIT. Copyright (c) 2026 Chuluu.
     "name": "Chuluu",
     "url": "https://github.com/ChuluuMGL"
   },
-  "softwareVersion": "0.6.0"
+  "softwareVersion": "0.7.0"
 } -->

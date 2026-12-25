@@ -2,9 +2,11 @@
 
 Use while drafting a proposal or repairing a proposal whose strategy feels disconnected. Complement the brief compliance matrix: that checks requirements; this checks why the recommended work follows from the evidence.
 
+Before filling rows, use [pitch-reasoning](pitch-reasoning.md) to challenge the jump from fact to diagnosis. Which plausible alternative would lead to a different recommendation? If missing evidence makes both credible, keep the uncertainty and specify a test.
+
 ## Working map
 
-| Client question | Evidence and source status | Diagnosis / implication | Recommended work | Example or mechanism | Deliverable / acceptance | Timing / dependency | Quote reference |
+| Client question | Evidence and source status | Competing explanations / deciding evidence | Choice / trade-off | Example or mechanism | Deliverable / acceptance | Timing / dependency | Quote reference |
 |---|---|---|---|---|---|---|---|
 
 Use stable internal IDs when a project is large. Keep IDs out of customer-facing headings unless useful. Do not force every introduction or closing page into a paid-service row. Not every problem must be sold a solution: mark deliberately excluded or deferred work and explain why internally.

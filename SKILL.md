@@ -1,6 +1,6 @@
 ---
 name: proposal
-description: Create, revise, or audit commercial proposals as editable PowerPoint, interactive HTML, or PDF, with proposal logic, case evidence, scope and pricing, presenter scripts, and format-specific validation. Use for client proposals, pitches, tenders, and proposal revisions, rather than general marketing websites.
+description: 商业提案、比稿、竞标、讲标、策略推导、去 AI 味、标书审查与失标复盘。Use for pitches, tenders, client proposals, argument reviews and presenter scripts, including editable PowerPoint, responsive HTML, PDFs and scoped revisions. Read the buyer’s decision and evidence before slide design.
 ---
 
 # Commercial Proposal · 商业提案
@@ -11,10 +11,21 @@ Turn a brief, research, cases, brand assets, scope, and budget into a proposal t
 
 - Read the latest source and user feedback. Preserve manual edits and approved content; do not regenerate an existing proposal for a narrow change.
 - Identify audience, decision, evidence, scope, format, and unresolved inputs. Mark uncertainty; never invent results, cases, prices, permissions, or delivery commitments.
-- `guided`: agree the argument and visual direction before building when those decisions are open. `auto`: proceed with reasonable stated assumptions when directly requested. Existing authorization or an approved design satisfies the relevant checkpoint; do not ask again.
+- In `guided`, confirm only unresolved choices about the argument and visual direction. In `auto`, check both internally, state assumptions and continue with the requested draft. Honor explicit review points and carry forward prior approvals.
 - `edit`: make scoped edits to PPT or HTML. `edit-final-polish`: use [final-polish-workflow](references/final-polish-workflow.md) for an existing PPTX with protected manual edits. `audit`: inspect without editing.
 - Default full creation output is the requested proposal plus a Markdown presenter script and unresolved-input list, unless declined. A small edit does not require rebuilding the entire script; synchronize affected sections and report any pre-existing drift.
 - Proposal creation does not itself authorize GitHub publication, production deployment, sending the proposal to a client, or paid asset generation.
+
+## Start a competitive pitch with the decision
+
+For a new pitch, strategy change, logic audit, “一眼 AI”, rehearsal or win/loss review, **read [pitch-reasoning](references/pitch-reasoning.md) before picking a route or planning slides**. Use the user's language. For a debrief, compare the actual brief, submitted work, stage material and feedback. Audits and debriefs are read-only by default. Return findings in chat and stop before authoring. Skip file-writing checks and report generation unless requested, and never write back to the original documents in this mode.
+
+- Distinguish what earns eligibility, what differentiates the top band, what the buyer must decide and what a real end user does. If the buyer set an exercise, show the exact event under the specified conditions. Trace the input to an independent source. A stand-in can explain a method but cannot establish a live result. If the problem is open, show why this is the right problem.
+- If the user supplies or references a team glossary, consult relevant entries within access and scope. Use terminology to find a question to verify. Test it against current project evidence before it can change the pitch. A glossary is optional. Keep private sources out of reusable files.
+- First tell a short, plain argument without slides. What specific observation changes which choice? Follow any comparison requirements in the brief. Otherwise test the strongest realistic alternative, including keeping the current approach, without a competitor quota. State what you would forgo, what might change your mind and what the team can demonstrate now. Use a bounded test when the evidence cannot settle the question.
+- A slogan, category system, content calendar or client instruction cannot by itself justify a choice. On a new brief or repeated objection, repair the first unsupported inference and show what changes in the work. Respect locked scope, flag unresolved conflicts privately.
+- Before a live pitch, try an unaided retelling by an uninvolved reader with only audience material. Simulated first reads require a fresh context with no author discussion or answer key. Check formal coverage separately. Never present simulated reading as a human rehearsal or predict a win from file checks. For non-live work, test the actual reading path.
+- These are working checks, not mandatory extra slides, outputs or approval rounds. For strictly cosmetic edits, conversion and file audits, skip strategic replanning.
 
 ## Route by delivery format
 
@@ -32,14 +43,14 @@ For HTML, distinguish responsive proposals from fixed-stage slide decks before u
 
 ## Shared proposal method
 
-1. **Audit inputs and define the argument.** Identify the client's problem, decision criteria, and why this approach fits. Use [proposal-routes](references/proposal-routes.md). For brief/tender work, map explicit requirements using [brief-compliance](references/brief-compliance.md); do not invent scoring weights.
-2. **Connect diagnosis to delivery.** Use [argument-traceability](references/argument-traceability.md): evidence → diagnosis → recommendation → proof/example → deliverable → schedule/cost. Catch unsupported diagnoses, unexplained services, and scope/price contradictions before styling. The map is an internal working artifact unless requested in the proposal.
-3. **Plan pages or scenes.** Each needs a client question, key message, explanatory/evidence object, source status, and role in the next decision. Use [page-types](references/page-types.md) and [story-map-and-sequencing](references/story-map-and-sequencing.md). A method diagram explains an approach; it does not prove past results.
+1. **Audit inputs and define the argument.** Identify the client's problem, decision criteria, and why this approach fits. Treat [proposal-routes](references/proposal-routes.md) as options, never a preset order. For brief/tender work, map explicit requirements using [brief-compliance](references/brief-compliance.md); do not invent scoring weights.
+2. **Connect diagnosis to delivery.** Use [argument-traceability](references/argument-traceability.md): observation → competing explanations → chosen action and trade-off → evidence or test → delivery and cost. Catch unsupported diagnoses, unexplained services, and scope/price contradictions before styling. The map is an internal working artifact unless requested in the proposal.
+3. **Plan pages or scenes.** Give each a purpose. For claims, plan the question, evidence, source status and role in the next decision. Use [page-types](references/page-types.md) and [story-map-and-sequencing](references/story-map-and-sequencing.md). A method diagram explains an approach; it does not prove past results.
 4. **Choose a visual system.** Respect supplied VI and approved references. Otherwise use [style-template-strategy](references/style-template-strategy.md) and [visual-system-card](references/visual-system-card.md). Test a representative introduction, mechanism, and dense business page before scaling a new style. Preserve deliberate whitespace; never fill an empty column with an unrelated image.
 5. **Write clear titles and copy.** Use [client-facing-copy](references/client-facing-copy.md). A title can be an evidenced conclusion or a precise subject such as “实施排期” or “服务报价”. Do not force slogans onto pricing, process, or appendix pages. Notes retain only necessary source, scope, uncertainty, and conditions.
 6. **Build for the chosen format.** PPT: retain editable text and diagrams where practical, use the runtime backend. HTML: read [web-proposals](references/web-proposals.md), select interactions by explanatory purpose using [web-interactions](references/web-interactions.md), then adapt the bundled component starter when useful. Do not add every component by default.
 7. **Synchronize and verify.** Update affected titles, captions, transcripts, resource links, totals, appendices, and script sections. Use [quality-check](references/quality-check.md) and report technical, visual, and commercial status separately per [quality-levels](references/quality-levels.md). For web deployment add the separate live-release evidence described in web-proposals.
-8. **Learn from accepted revisions.** When requested to improve the reusable skill, use [iteration-learning](references/iteration-learning.md). Extract general decisions and neutral examples; do not copy the client's project or turn a local preference into a universal law.
+8. **Learn from accepted revisions.** When requested to improve the reusable skill, use [iteration-learning](references/iteration-learning.md). For controlled comparisons see [blind review](examples/pitch-review/README.md). Extract general decisions and neutral examples, do not copy the client's project or turn a local preference into a universal law.
 
 ## Load references selectively
 

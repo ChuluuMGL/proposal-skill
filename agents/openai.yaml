@@ -1,8 +1,8 @@
 interface:
   display_name: "商业提案 · PPT 与网页"
-  short_description: "Proposal logic, editable PPT, interactive HTML, and QA"
+  short_description: "比稿读题、策略取舍、讲标复盘与可编辑 PPT、网页提案"
   brand_color: "#0E5E43"
-  default_prompt: "Use $proposal to create or revise a commercial proposal in PPT or interactive HTML, connecting diagnosis to delivery and reporting format-specific QA."
+  default_prompt: "用 $proposal 从客户的决策和真实场景出发，讲清证据怎样改变选择，再按需求制作、修改或复核提案。"
 
 policy:
   allow_implicit_invocation: true

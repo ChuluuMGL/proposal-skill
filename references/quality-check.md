@@ -1,6 +1,6 @@
 # Quality Check
 
-Run this before delivery. Treat unchecked `[BLOCKER]` items as no-delivery conditions unless the user explicitly accepts the downgrade.
+Run the applicable checks before delivery. Respect the requested scope. A review, debrief or narrow edit does not require authoring a fresh deck, script or visual system. Treat unchecked `[BLOCKER]` items as no-delivery conditions unless the user explicitly accepts the downgrade.
 
 Use this format in the final handoff or internal QA note:
 
@@ -18,28 +18,38 @@ Use this format in the final handoff or internal QA note:
 
 - [ ] [BLOCKER] The current runtime can read `SKILL.md` and all required `references/*.md` files.
 - [ ] [BLOCKER] The source brief/files were actually read or the missing source is marked.
-- [ ] [BLOCKER] Output location is writable.
+- [ ] [BLOCKER] When writing files, the output location is writable.
 - [ ] [BLOCKER] If a `.pptx` is promised, a PPTX backend is available and named.
-- [ ] [BLOCKER] If no PPTX backend is available, the delivery is downgraded to `blueprint-only`, `copy-and-script`, `template-spec`, or `html-demo` and clearly labeled.
-- [ ] [BLOCKER] The final package includes the requested `.pptx` and same-name `.md` script, unless explicitly downgraded.
+- [ ] [BLOCKER] If PPTX was requested but unavailable, state the gap. Obtain agreement before switching formats. HTML requested as the primary format is a complete deliverable.
+- [ ] [BLOCKER] Match the package to the requested format and scope. Apply file-specific gates only to the relevant formats.
 - [ ] [WARN] Runtime limitations are listed in the final response when rendering/open validation cannot be performed.
 
 ## 1. Story Gate
 
-- [ ] [BLOCKER] The deck has a one-sentence winning thesis.
+For competitive work use [pitch-reasoning](pitch-reasoning.md). Do not certify a winning argument on the basis of a complete outline.
+
+- [ ] Quote or locate the crucial observation. Show which choice would change if that observation were reversed. Distinguish the buyer’s instruction from independent judgment.
+- [ ] Compare the strongest alternative fairly. Name what the selected sample proves, what it cannot establish, and the next check. If replacing the brand or user situation changes nothing substantive, revise the argument first.
+- [ ] On a live route, record unprompted recall and the strongest unresolved doubt before giving the reviewer the annexes. Mark untested when unavailable. Check the shortened route still contains the decisive proof.
+- [ ] Check fit at the moment of use. Do text and adjacent example answer the same question? Can the demo actually exhibit the promised action under presentation conditions?
+
+
+- [ ] [BLOCKER] The core recommendation is understandable without the slogan or taxonomy.
+- [ ] Body slides follow one clear primary spine; secondary taxonomies (capability tags, task ratios, channel matrices) stay in an overview table or appendix rather than cross-tagging body pages.
+- [ ] For timed live pitches under a formal tender, the stage deck is separated from the full written compliance pack so the talk stays comprehensible within time.
 - [ ] [BLOCKER] The deck starts from the client's problem or decision criteria, not the vendor's service list.
-- [ ] [BLOCKER] The chapter flow can be explained in roughly 3 minutes.
+- [ ] [BLOCKER] The main talk fits the available time, including demonstrations. Label estimates separately.
 - [ ] Each chapter advances the commercial argument.
 - [ ] The closing page returns to the opening thesis or cooperation promise.
-- [ ] The proposal route matches the brief: brand/social/content, annual retainer, project execution, consulting/AI/SaaS, or partnership/sponsorship.
+- [ ] The chosen route fits the brief and any mandatory order.
 
 ## 2. Per-Slide Gate
 
 Check every slide:
 
-- [ ] [BLOCKER] One slide has one core judgment.
+- [ ] [BLOCKER] One slide has one clear purpose, including navigation or transition.
 - [ ] [BLOCKER] Title accurately names the subject or states a supported conclusion; it is not an empty slogan.
-- [ ] [BLOCKER] A visible proof object supports the title.
+- [ ] [BLOCKER] For substantive claims, visible evidence supports the stated inference, or the claim is explicitly a proposal or hypothesis.
 - [ ] The slide has an obvious reason to exist in the story.
 - [ ] Long reasoning is in the presenter script, not the slide body.
 - [ ] Unknown claims are marked as `待确认`, `暂无公开数据`, `需客户确认`, or equivalent.
@@ -64,7 +74,7 @@ Check every slide:
 - [ ] [BLOCKER] No large empty lower-third, empty bordered placeholder, or unused media frame remains on a client-facing slide.
 - [ ] Each slide has an explicit layout recipe and density class when building a new deck.
 - [ ] Standard and proof-dense pages use the lower third deliberately through proof, conclusion, timeline, source status, or a visual anchor.
-- [ ] Every 3-5 slides, the deck changes rhythm through a section divider, big-idea slide, visual proof page, quote, summary, or low-density transition.
+- [ ] Vary the pace when the audience needs to follow a new decision, a demonstration or a change of topic.
 - [ ] Margins, title positions, page numbers, and footer/source style are consistent.
 - [ ] Chapter dividers are visually unmistakable and cannot be confused with normal body pages.
 - [ ] The deck has visible silhouette variation across chapter, reasoning, image-led, diagram, and proof-dense pages without changing art direction.
@@ -137,9 +147,10 @@ Use this when a style demo or prototype is produced as HTML before PPTX conversi
 
 ## 7. Presenter Script Gate
 
-- [ ] [BLOCKER] A same-name `.md` presenter script exists unless the user explicitly declined it.
-- [ ] The script includes overall presentation logic.
-- [ ] Each slide has objective, why it appears here, exact talk track, transition sentence, and confirmation notes.
+- [ ] [BLOCKER] Full deck creation has a same-name `.md` presenter script unless declined.
+- [ ] The script includes overall presentation logic. The short version retains the central decision and at least its strongest proof.
+- [ ] Compare time spent on the most important example with setup and recap. Verify spoken numbers, clicks, pauses, demos and questions. Record which version was tested and how.
+- [ ] The script distinguishes spoken passages, transitions and backup. Apply script checks only when a script is in scope.
 - [ ] The script does not merely repeat slide text.
 - [ ] Missing information and assumptions are listed clearly.
 - [ ] Generated/conceptual images, unverified data, and pending client inputs are disclosed.

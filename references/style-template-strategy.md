@@ -43,7 +43,7 @@ Preview rules:
 - Make the directions meaningfully different in proof language, not only palette.
 - Include at least one conservative/business-safe option for high-stakes B2B work.
 - Include at most one expressive/bold option unless the user explicitly asked for experimental styles.
-- Do not scale to a full deck until the user selects a direction or the three-page gate passes.
+- In `guided`, ask the user to choose if the direction is still open. In `auto`, select the strongest fit internally. Both modes require the three-page review for a new visual direction.
 - If a large template library is available, shortlist from compact metadata first; load full design rules only for the chosen family.
 
 This gate is inspired by visual-first slide workflows such as `frontend-slides`, but proposal must keep business proof, budget, KPI, risk, and presenter-script requirements above motion or decorative style.
@@ -313,6 +313,6 @@ Do not let large flat color blocks do the job of real visuals. If a slide depend
 6. Create an asset plan.
 7. Build the three-page sample gate.
 8. Visually review full-size samples.
-9. Only after approval, scale the system to the full deck.
+9. Once the samples pass and any requested review is complete, apply the design to the full deck. Public templates still need human visual approval before being labeled approved.
 10. Render final full-size slides and contact sheet.
 11. Fix layout, style, readability, and compatibility issues.
