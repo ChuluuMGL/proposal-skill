@@ -97,6 +97,8 @@ It is **anti-fabrication by design**: it never invents data, cases, pricing, awa
 
 ## Workflow
 
+For a competitive pitch, [test the buyer’s decision](./references/pitch-reasoning.md) before planning slides. Identify a fact that changes the work, show the decisive proof and check unaided recall separately from tender coverage. Use a team glossary to raise questions that require project evidence. [Compare two drafts blind](./examples/pitch-review/README.md) and retain disagreement.
+
 This skill uses a stage-gated workflow inspired by professional proposal production:
 
 | Stage | Gate | Deliverable |
@@ -179,7 +181,7 @@ See [`references/runtime-compatibility.md`](./references/runtime-compatibility.m
 
 ## Proposal Routes
 
-The skill does not force every proposal into the same template. It routes the project into one primary proposal type:
+Follow required ordering first, then choose or combine relevant examples.
 
 | Route | Best For |
 |---|---|
@@ -210,6 +212,13 @@ See [`references/proposal-routes.md`](./references/proposal-routes.md) for the f
 | [`references/output-contract.md`](./references/output-contract.md) | Required PPTX and presenter-script output format. |
 | [`references/runtime-compatibility.md`](./references/runtime-compatibility.md) | Agent compatibility, PPTX backend requirements, and fallback modes. |
 | [`references/quality-check.md`](./references/quality-check.md) | Final QA checklist and common failure modes. |
+| [`references/pitch-reasoning.md`](./references/pitch-reasoning.md) | Pitch decisions, evidence, rehearsal and debrief (Chinese). |
+| [`examples/pitch-review/README.md`](./examples/pitch-review/README.md) | Offline comparison protocol and limits. |
+| [`examples/pitch-review/briefs.json`](./examples/pitch-review/briefs.json) | Four fictional briefs in Chinese. |
+| [`examples/pitch-review/task.txt`](./examples/pitch-review/task.txt) | Independent writer instructions. |
+| [`examples/pitch-review/checks.json`](./examples/pitch-review/checks.json) | Criteria reserved for the second pass. |
+| [`scripts/blind_pitch_review.py`](./scripts/blind_pitch_review.py) | Build reversed reading packs and reveal both decisions. |
+| [`tests/test_blind_pitch_review.py`](./tests/test_blind_pitch_review.py) | Packaging and decoding tests. |
 | [`scripts/audit_proposal_pptx.py`](./scripts/audit_proposal_pptx.py) | Objective delivery QA — validates the pptx, slide count, placeholder leakage, and script alignment. |
 | [`assets/minimal-proposal-template.pptx`](./assets/minimal-proposal-template.pptx) | Neutral fallback PowerPoint template. |
 | [`assets/demo/`](./assets/demo) | Rendered concept-demo images of the three style families (shown at the top). |
@@ -260,10 +269,10 @@ Restart your agent after installation so the skill metadata is reloaded.
 Use $proposal to create a business proposal from the brief below.
 
 Do not build the deck yet. First return:
-1. Brief audit + compliance matrix (extract every scored requirement with weight and source)
+1. Brief audit + compliance matrix (extract each criterion, source and any stated weight)
 2. Winning thesis
 3. Chapter structure
-4. Slide-by-slide titles, proof object, and which brief requirement each slide maps to
+4. Slide titles, supporting evidence, the decision at stake and why the next slide follows
 5. Visual system card (colors / fonts / charts / modules / reject rules)
 6. Questions that need my confirmation
 
@@ -277,7 +286,7 @@ brief:
 Use $proposal to produce, from the brief below:
 1. The deck format that fits this runtime (.pptx if a backend exists, else .html)
 2. A same-name Markdown presenter script
-3. The Brief Compliance Matrix (as an appendix)
+3. Internal brief coverage and a separate check of what the listener can retell
 
 Requirements: infer type and page count; mark unknowns as to-be-confirmed; do not invent data; emit the visual system card before drawing; run the compliance gate before delivery.
 brief:
@@ -291,7 +300,7 @@ brief:
 ## Design Principles
 
 - Start from the client's business problem, not the vendor's service list.
-- Every slide should make one judgment and show one proof object.
+- Give each slide one purpose. Support substantive claims. Let transitions stay simple.
 - Use precise subject titles or supported conclusions according to the page purpose.
 - Put reasoning and oral explanation into the presenter script, not dense slide text.
 - Do not invent data, cases, awards, platform permissions, pricing, or performance results.

@@ -1,7 +1,7 @@
 {
   "name": "proposal",
   "display_name": "商业提案 · PPT 与网页",
-  "description": "商业提案策划、写作、设计与精修：共用诊断到交付的论证逻辑，分别输出可编辑 PPT、交互式 HTML 和 PDF，包含主讲稿、网页组件及分层验收。",
+  "description": "商业提案、比稿读题、策略推导、讲标与复盘。用客户证据检验取舍，制作与复核可编辑 PPT、交互式 HTML、PDF 和逐字稿。",
   "version": "0.6.0",
   "author": {
     "name": "Chuluu",
@@ -39,6 +39,9 @@
     "提案PPT",
     "商业提案",
     "比稿PPT",
+    "讲标复盘",
+    "策略推导",
+    "pitch rehearsal",
     "竞标方案",
     "方案PPT",
     "风格模板",

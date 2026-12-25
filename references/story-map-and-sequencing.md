@@ -13,6 +13,10 @@ Create this map before moving or rewriting pages in final-polish work:
 - Enter platforms, media, or execution ownership only after the relevant strategic judgment is established.
 - A chapter transition must answer: what have we now proved, and why does that make the next decision necessary?
 
+## First hearing
+
+For live delivery, mark the main talk separately from navigation and backup. Remove the section headings, then check whether each answer creates a real reason to hear the next. Put the point of greatest doubt beside its strongest proof. For a short cut, run [the retelling test](pitch-reasoning.md) again with just what survives.
+
 ## Commercial title test
 
 A title is ready when a client can understand the page decision without listening to the presenter. A subtitle can state evidence or boundary; body content explains the mechanism or action.

@@ -36,11 +36,11 @@ python3 scripts/compare_protected_elements.py capture baseline.pptx protected-el
 
 Create `story-map.md` before changing page order. For each page write chapter, commercial question, conclusion, why it follows the preceding page, and what it makes possible next. Use `story-map-and-sequencing.md`.
 
-Resolve duplicated or prematurely completed themes. A default causal order is: `opportunity and problem → overall strategy → trust building → audience asset → transaction validation → delivery mechanism → next-stage action`. Use another sequence only when the story map explains why.
+For an authorized logic revision, trace the first unsupported inference using [pitch-reasoning](pitch-reasoning.md). Choose the order from the buyer’s decision. When scope is locked, preserve the requested pages and report concerns separately.
 
 ## Gate C — client-facing copy
 
-Scan every client-facing title, subtitle, label, and conclusion with `client-facing-copy.md`. Move internal discussion, caveats, and oral elaboration to the presenter script; do not leave them on the client page.
+Scan every client-facing title, subtitle, label, and conclusion with `client-facing-copy.md`. Move internal discussion and optional narration off the client page. Keep any condition that changes the meaning of a commitment visible beside it.
 
 ## Gate D — visual system and page rhythm
 

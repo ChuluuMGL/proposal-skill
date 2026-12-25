@@ -12,13 +12,13 @@ Determine these routing choices before writing slide content.
 - `auto`: produce the full PPTX and script in one pass with assumptions marked when a PPTX backend is available; otherwise use the best fallback mode.
 - `edit`: modify an existing PPTX or HTML proposal and keep the source deck's visual rules unless asked to restyle.
 - `edit-final-polish`: protect manual edits, map page-level feedback, and issue separate technical/visual/commercial acceptance reports for an existing client deck.
-- `audit`: review a proposal deck and return issues/recommendations only.
+- `audit`: review without editing. For debriefs and comparative audits use [pitch-reasoning](pitch-reasoning.md), report evidence and uncertainty, then stop. Do not generate a new proposal.
 
 Default: `guided` for new proposals with unresolved strategic choices. Existing authorization and approved decisions satisfy the corresponding checkpoint; narrow edits do not restart all gates.
 
 ### Proposal Route
 
-Choose one primary route from `proposal-routes.md`:
+After reading the assignment, select or combine relevant examples from `proposal-routes.md`. The required sequence and buyer’s decision take precedence over these options.
 
 - `brand-social-content`
 - `annual-operation-retainer`
@@ -30,11 +30,7 @@ If unsure, infer from the brief and state the assumption.
 
 ### Depth
 
-- `light`: 10-15 slides, suitable for early discussion or small proposal.
-- `standard`: 18-30 slides, suitable for normal client proposal or comparison.
-- `deep`: 30-60 slides, suitable for annual plan, formal tender, or complex execution.
-
-Default: `standard`.
+Use the actual time limit, written requirements and demonstration time to determine depth. Distinguish what needs a hearing from what only needs to be findable. Respect locked page counts and formats.
 
 ### Visual Source
 
@@ -119,6 +115,8 @@ Suggested questions:
 2. 是否有客户 VI、logo 或参考 PPT？
 3. 需要包含报价/团队/案例/逐字稿中的哪些？
 
+For new pitches, first read [pitch-reasoning](pitch-reasoning.md). Look for the buyer’s decision and the user behavior that would change it before asking about presentation style. Internal working notes need not become client deliverables.
+
 ## Stage 1: Brief Intake Check
 
 Read the actual input files or pasted brief. Produce a brief audit before strategy.
@@ -144,25 +142,25 @@ Gate: do not invent missing fields. In guided mode, continue to Stage 2 using cl
 
 ## Stage 1.5: Brief Decomposition (brief / tender / RFP responses)
 
-For any proposal responding to a brief, tender, or RFP, decompose the source into a numbered, scored requirement list *before* planning pages. Follow `references/brief-compliance.md`:
+For any proposal responding to a brief, tender, or RFP, decompose the source into a numbered requirement list with any stated scores *before* planning pages. Follow `references/brief-compliance.md`:
 
 - Extract the brief's OWN requirements / scoring criteria (verbatim where listed), one per row, with type, weight (if stated), and source location.
 - Ambiguous or unverifiable items → mark `待确认`, do not invent.
-- This list is the backbone every page must map back to (Stage 2 page plan + Stage 6 compliance gate).
+- The list controls completeness. Read the top and ordinary bands side by side. A talk may foreground one decisive example and point to other evidence in the written submission where permitted.
+- For an open brief identify the actual decision. Do not manufacture a rubric.
 
-For open creative pitches with no stated criteria, infer 3–7 decision criteria from the client goal and mark them as assumptions — see the open-brief fallback in `brief-compliance.md`.
+## Before the blueprint
 
+Use [pitch-reasoning](pitch-reasoning.md) for competitive work. Try a spoken argument and one discriminating example before committing to the order. Preserve what would change the decision if time shrinks. In auto mode do this internally and continue.
 
 ## Stage 2: Proposal Blueprint
 
-Create the commercial logic before slide copy. Build the compact evidence → diagnosis → recommendation → deliverable → schedule/cost map in `argument-traceability.md`; use it to catch unsupported or disconnected pages.
-
-Required output:
+Before slide copy, test the proposed decision, alternative and evidence with [argument-traceability](argument-traceability.md). Include relevant deliverables, timing and cost. For a full blueprint, adapt the following fields. For a logic-only request, stop at the requested analysis. Skip visual planning and do not generate files unless requested.
 
 ```markdown
 ## 提案蓝图
 
-### 1. 赢标主张
+### 1. 客户要做的选择、关键依据、备选与取舍
 
 ### 2. 客户最关心的判断标准
 
@@ -304,7 +302,7 @@ Gate rules:
 
 Write slide-level copy from the approved blueprint.
 
-For each slide, draft:
+For each slide, draft the applicable parts:
 
 - final slide title
 - subtitle or lead sentence
@@ -317,7 +315,7 @@ Quality gate:
 
 - One slide = one judgment.
 - Slide title is a precise subject or an evidenced conclusion; use the page job to decide.
-- Every slide has a visible proof object.
+- Show evidence for substantive claims and distinguish hypotheses. Navigation and transitions need no decorative evidence.
 - No slide depends on long oral explanation to make sense.
 
 ## Stage 4: Deck Build
@@ -349,9 +347,9 @@ Gate: do not deliver before rendering/inspection when the runtime can render. If
 
 ## Stage 5: Presenter Script
 
-Write the `.md` script after slide order is final.
+Draft the pivotal explanation early. Finalize the `.md` script against the chosen live route, distinguishing main talk, quick reference and Q&A. Allow for pauses, playback and the actual speaking limit. Retest shortened scripts.
 
-Each slide needs:
+For a requested or default script, use these fields where relevant. Mark backup pages as such and omit spoken text for silent transitions.
 
 - page objective
 - why this slide appears here
@@ -365,16 +363,16 @@ The script should make the presenter's reasoning explicit, while the slide remai
 
 Run `quality-check.md` before final response.
 
-Run the **Brief Compliance Gate** (for brief / tender / RFP responses): every brief requirement maps to a slide + proof (`✅`); no **weighted** requirement is left a `⚠️ 缺口`; no slide is an unmapped 自嗨页. Deliver the compliance matrix as a client-facing appendix. See `references/brief-compliance.md`.
+For brief or tender responses, run [brief-compliance](brief-compliance.md) against actual evidence. Keep the map internal unless required or requested. Report live understanding separately from document coverage.
 
 For `edit-final-polish`, run `final-polish-workflow.md` Gate A–F. The final response and presenter script must state the same delivery state and validation status; if CJK render/open validation is incomplete or a preview loses glyphs, state the limitation and keep the package below `客户可交付版`.
 
 
-Final response must include:
+For file creation, report applicable items only. In an audit or debrief give findings and limitations. For an edit report the authorized changes and what was verified.
 
 - deck format delivered: `.pptx` / `.html` / `.pdf`
 - deck path
-- script MD path
+- script MD path if included
 - mode used: guided / auto / edit / edit-final-polish / audit
 - runtime and deck/PPTX backend used
 - template or visual source used
