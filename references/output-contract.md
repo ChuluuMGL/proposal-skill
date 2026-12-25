@@ -12,7 +12,7 @@ Never silently swap formats. If the user asked for PPTX but only HTML/PDF is pro
 
 Full creation includes the presenter script `.md` and unresolved inputs unless the user declines them. For narrow edits synchronize affected sections rather than rebuilding unrelated deliverables.
 
-For a formal brief, maintain an internal [requirements and evidence map](brief-compliance.md). Include a client appendix only if requested or required. A logic review or debrief produces findings, without a default deck or script. If even an HTML deck is not possible, fall back to blueprint / copy-and-script / template-spec per `runtime-compatibility.md` and label the package accordingly.
+For a formal brief, maintain an internal [requirements and evidence map](brief-compliance.md). Include a client appendix only if requested or required. When a formal tender also includes a tightly timed live presentation, deliver a concise stage deck separate from the full written compliance pack rather than merging both into one oversized presentation. A logic review or debrief produces findings, without a default deck or script. If even an HTML deck is not possible, fall back to blueprint / copy-and-script / template-spec per `runtime-compatibility.md` and label the package accordingly.
 
 ## Delivery State Contract
 

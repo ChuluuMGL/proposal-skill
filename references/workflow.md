@@ -151,7 +151,7 @@ For any proposal responding to a brief, tender, or RFP, decompose the source int
 
 ## Before the blueprint
 
-Use [pitch-reasoning](pitch-reasoning.md) for competitive work. Try a spoken argument and one discriminating example before committing to the order. Preserve what would change the decision if time shrinks. In auto mode do this internally and continue.
+Use [pitch-reasoning](pitch-reasoning.md) for competitive work. Try a spoken argument and one discriminating example before committing to the order. Preserve what would change the decision if time shrinks. In guided mode, freeze the one-page argument, single primary spine, and core trade-off before expanding a full deck; if two consecutive revision rounds still trigger "太平 / 没主线 / 一眼 AI", break the churn loop by revisiting the earliest unsupported inference rather than patching copy in place. In auto mode do this internally and continue.
 
 ## Stage 2: Proposal Blueprint
 

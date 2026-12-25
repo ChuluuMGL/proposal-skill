@@ -35,6 +35,8 @@ For competitive work use [pitch-reasoning](pitch-reasoning.md). Do not certify a
 
 
 - [ ] [BLOCKER] The core recommendation is understandable without the slogan or taxonomy.
+- [ ] Body slides follow one clear primary spine; secondary taxonomies (capability tags, task ratios, channel matrices) stay in an overview table or appendix rather than cross-tagging body pages.
+- [ ] For timed live pitches under a formal tender, the stage deck is separated from the full written compliance pack so the talk stays comprehensible within time.
 - [ ] [BLOCKER] The deck starts from the client's problem or decision criteria, not the vendor's service list.
 - [ ] [BLOCKER] The main talk fits the available time, including demonstrations. Label estimates separately.
 - [ ] Each chapter advances the commercial argument.
