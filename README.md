@@ -8,11 +8,17 @@
 [Simplified Chinese](./README.zh-CN.md) | English
 
 [![Skill](https://img.shields.io/badge/AI%20Skill-proposal-0E5E43)](./SKILL.md)
-[![Version](https://img.shields.io/badge/version-0.6.0-green)](./skill.json)
+[![Version](https://img.shields.io/badge/version-0.7.0-green)](./skill.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](./LICENSE)
 [![QA](https://img.shields.io/badge/QA-audited%20deck-0E5E43)](./scripts/audit_proposal_pptx.py)
 [![Workflow](https://img.shields.io/badge/workflow-stage--gated-purple)](./references/workflow.md)
 [![by Chuluu](https://img.shields.io/badge/by-Chuluu-0E5E43)](https://github.com/ChuluuMGL)
+
+### New in 0.7.0
+
+- [Plan a pitch](references/pitch-reasoning.md) around the buyer's decision. Follow any required comparisons. Otherwise test the strongest realistic alternative, which may be keeping the current arrangement.
+- Separate a timed talk from the written submission. Use the [offline blind review](examples/pitch-review/README.md) to check what a new reader remembers and still doubts.
+- [Guided mode](references/workflow.md) asks only about open decisions. Automatic drafting checks the argument and visual direction internally and records assumptions.
 
 ### New in 0.6.0
 
@@ -111,7 +117,7 @@ This skill uses a stage-gated workflow inspired by professional proposal product
 | 5. Presenter script | Write the proposal logic and slide-by-slide talk track. | `.md` script |
 | 6. Final QA | Check logic, evidence, visual layout, budget, KPI, and risk. | Delivery-ready package |
 
-Default mode is `guided`: the agent stops after the blueprint and waits for confirmation before building the deck. If you ask it to proceed directly, it uses `auto` mode and marks missing information as "to be confirmed."
+The default `guided` mode asks you to resolve open choices in the blueprint before the full build. Ask for a complete draft to use `auto` mode. It preserves prior decisions and flags missing information.
 
 ---
 
@@ -141,7 +147,7 @@ Pure standard library (`zipfile` + `xml`); `python-pptx` is optional and unlocks
 
 | Mode | When to Use | Behavior |
 |---|---|---|
-| `guided` | You want to review the strategy before slides are built. | Produces the audit and blueprint first, then waits for confirmation. |
+| `guided` | You want to review the strategy before slides are built. | Presents the audit and blueprint, then asks about unresolved choices. |
 | `auto` | You need a complete first draft quickly. | Builds the full deck (`.pptx`, `.html`, or `.pdf`) and script with assumptions clearly marked. |
 | `edit` | You already have a PPTX. | Preserves the deck's visual system unless you ask for a redesign. |
 | `audit` | You only want review feedback. | Reviews the deck and returns findings, risks, and revision suggestions. |
@@ -390,5 +396,5 @@ MIT. Copyright (c) 2026 Chuluu.
     "name": "Chuluu",
     "url": "https://github.com/ChuluuMGL"
   },
-  "softwareVersion": "0.6.0"
+  "softwareVersion": "0.7.0"
 } -->

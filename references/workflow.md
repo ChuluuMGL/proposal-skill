@@ -1,6 +1,6 @@
 # Guided Workflow and Stage Gates
 
-Use this file when the task needs a structured, engineering-like proposal creation process. The default mode is guided: confirm the blueprint before building the PPTX unless the user asks for direct generation.
+Use this file to plan and build a proposal. Follow the user's requested mode and carry forward decisions they have already approved.
 
 ## Stage 0: Start and Route
 
@@ -8,8 +8,8 @@ Determine these routing choices before writing slide content.
 
 ### Work Mode
 
-- `guided`: first produce blueprint, then wait for user confirmation before building files.
-- `auto`: produce the full PPTX and script in one pass with assumptions marked when a PPTX backend is available; otherwise use the best fallback mode.
+- `guided` presents the blueprint and asks for confirmation only on unresolved choices before the full build.
+- `auto` checks the blueprint and visual direction internally, then builds the requested format and script with assumptions marked. Respect explicit review points and obtain agreement before changing a required format.
 - `edit`: modify an existing PPTX or HTML proposal and keep the source deck's visual rules unless asked to restyle.
 - `edit-final-polish`: protect manual edits, map page-level feedback, and issue separate technical/visual/commercial acceptance reports for an existing client deck.
 - `audit`: review without editing. For debriefs and comparative audits use [pitch-reasoning](pitch-reasoning.md), report evidence and uncertainty, then stop. Do not generate a new proposal.
@@ -151,7 +151,7 @@ For any proposal responding to a brief, tender, or RFP, decompose the source int
 
 ## Before the blueprint
 
-Use [pitch-reasoning](pitch-reasoning.md) for competitive work. Try a spoken argument and one discriminating example before committing to the order. Preserve what would change the decision if time shrinks. In guided mode, freeze the one-page argument, single primary spine, and core trade-off before expanding a full deck; if two consecutive revision rounds still trigger "太平 / 没主线 / 一眼 AI", break the churn loop by revisiting the earliest unsupported inference rather than patching copy in place. In auto mode do this internally and continue.
+Use [pitch-reasoning](pitch-reasoning.md) for competitive work. Test a short spoken argument and one example that shows why the buyer would choose this approach. Keep the decisive evidence if time shrinks. If the same objection persists for two rounds, revisit the first unsupported inference before revising the copy again.
 
 ## Stage 2: Proposal Blueprint
 
@@ -200,7 +200,7 @@ Before slide copy, test the proposed decision, alternative and evidence with [ar
 ### 8. 需要确认的问题
 ```
 
-Gate: in guided mode, stop here and ask the user to confirm the blueprint before building the deck. If a rich style is requested, no client VI exists, or a reusable public template is being created, use `style-template-strategy.md`, `visual-system-card.md`, and the selected `templates/style-specs/*.md`; create/specify the three-page sample gate before scaling to the full deck. In auto mode, proceed, but still apply the Visual System Card and Style DNA Contract and record visual assumptions in the script.
+Check the main argument, the trade-off and the example that demonstrates it. In `guided`, ask only about open decisions. In `auto`, do this internally and continue. If a rich style is requested, no client VI exists, or a reusable public template is being created, use `style-template-strategy.md`, `visual-system-card.md`, and the selected `templates/style-specs/*.md`. Review three sample pages before scaling and record visual assumptions in the script.
 
 For strong visual routes, the preferred sample set is exactly:
 
@@ -212,7 +212,7 @@ Use these samples to decide whether the style can be used across the deck or onl
 
 ## Stage 2.5: Template Selection Gate
 
-This is an explicit, user-visible checkpoint. Do not skip silently into slide copy. When the visual source resolves to a public template family (no client VI, no user reference deck, no approved strong-style direction), stop and let the user choose the family before any page is authored.
+Keep an existing visual direction. When the choice is still open, use the comparison below to recommend a template. In `guided`, show the options for the user's decision. In `auto`, choose internally and record the selection.
 
 Required output:
 
@@ -237,7 +237,8 @@ Required output:
 ### 确认方式
 
 - 用户已指定家族：→ 直接用，记录在案
-- 用户未指定：→ 用首选家族，但先展示该家族的三页样张（封面 / 机制 / 密集页）供用户确认或改选
+- guided 且方向未定：展示首选方案的三页样张（封面 / 机制 / 密集页），供用户确认或改选
+- auto 且方向未定：选用首选方案，检查三页样张后继续制作，记录选择依据
 - 用户拒绝首选：→ 切换备选，重做三页样张
 ```
 
@@ -246,7 +247,6 @@ Gate rules:
 - The recommendation must tie back to the winning thesis and proposal route, not to a personal visual preference. State *why this family helps the client decide*, e.g. "premium-boardroom because this is a formal tender judged on procurement rigor."
 - If the user has already supplied a client VI, reference deck, or explicit visual direction, skip the family table — that decision is already made. Just record the resolved visual source and move on.
 - For a public skill demo or a style-rich request, the three-page sample is mandatory before scaling; see `style-template-strategy.md`.
-- Never proceed to full slide copy on an unconfirmed family in guided mode. In auto mode, proceed with the top recommendation but still emit the three-page sample and record the assumption.
 
 ## Stage 2.6: Visual System Card Gate
 

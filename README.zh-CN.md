@@ -8,11 +8,17 @@
 中文 | [English](./README.md)
 
 [![Skill](https://img.shields.io/badge/AI%20Skill-proposal-0E5E43)](./SKILL.md)
-[![Version](https://img.shields.io/badge/version-0.6.0-green)](./skill.json)
+[![Version](https://img.shields.io/badge/version-0.7.0-green)](./skill.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](./LICENSE)
 [![QA](https://img.shields.io/badge/QA-audited%20deck-0E5E43)](./scripts/audit_proposal_pptx.py)
 [![Workflow](https://img.shields.io/badge/workflow-stage--gated-purple)](./references/workflow.md)
 [![by Chuluu](https://img.shields.io/badge/by-Chuluu-0E5E43)](https://github.com/ChuluuMGL)
+
+### 0.7.0 新增能力
+
+- [比稿策略](references/pitch-reasoning.md)从客户真正要做的选择出发。标书指定了竞品和数量就按要求核对，否则优先比较最有说服力的替代方案，包括维持现状。
+- 限时讲标稿与书面应标材料分开准备。用[离线盲评](examples/pitch-review/README.md)检查第一次读稿的人记住了什么、还有哪些疑问。
+- [分步制作](references/workflow.md)只确认还没定下来的选择。直接生成时，技能自行检查主线和视觉方向，标明假设后继续制作。
 
 ### 0.6.0 新增能力
 
@@ -110,8 +116,8 @@
 | 5. 逐字稿 | 撰写提案逻辑和逐页讲述话术。 | `.md` 逐字稿 |
 | 6. 最终 QA | 检查逻辑、证据、视觉、预算、KPI 和风险。 | 可交付文件包 |
 
-默认模式是 `guided`：Agent 会先输出提案蓝图，等待确认后再生成 deck。
-如果你要求“直接生成”，它会进入 `auto` 模式，并把缺失信息标注为“待确认”。
+默认使用 `guided` 模式，先给出蓝图，只就未定的选择请你确认。
+如果你要求“直接生成”，它会进入 `auto` 模式，沿用已确认的决定，并把缺失信息标注为“待确认”。
 
 ---
 
@@ -141,7 +147,7 @@ python3 scripts/audit_proposal_pptx.py assets/minimal-proposal-template.pptx --t
 
 | 模式 | 适用情况 | 行为 |
 |---|---|---|
-| `guided` | 需要先确认策略和结构。 | 先输出审计和蓝图，确认后再做 deck。 |
+| `guided` | 需要先确认策略和结构。 | 先输出审计和蓝图，只就未定的选择请你确认。 |
 | `auto` | 需要快速得到完整初稿。 | 直接生成完整 deck（`.pptx`、`.html` 或 `.pdf`）和逐字稿，假设项明确标注。 |
 | `edit` | 已有 PPTX 需要优化。 | 保留原视觉系统，除非你要求重新设计。 |
 | `audit` | 只需要审阅或诊断。 | 输出问题、风险和修改建议，不生成新 PPT。 |
@@ -390,5 +396,5 @@ MIT. Copyright (c) 2026 Chuluu.
     "name": "Chuluu",
     "url": "https://github.com/ChuluuMGL"
   },
-  "softwareVersion": "0.6.0"
+  "softwareVersion": "0.7.0"
 } -->

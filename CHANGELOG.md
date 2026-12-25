@@ -7,9 +7,18 @@ reconstructed from git history (`skill.json` version bumps and existing tags).
 
 ## [Unreleased]
 
-- Competitive pitch work now starts with the buyer's actual decision and a competing explanation. Add a first-hearing review and a comparison method for debriefs. Separate procurement evidence from the spoken argument, removing presumed weights and mandatory client matrices.
-- Optional offline blind review with fictional briefs, reversed reading order and independent verdicts. Treat industry glossaries as leads for checking project facts.
-- Added a 5-point quick-check brake at the top of `pitch-reasoning.md`, explicit competitor/positioning grounding, single-spine anti-cross-tagging rules, physical separation of timed live stage decks from written tender packs, skeleton-freeze/churn-breaker guardrails, blind-test calibration (keeping memorable human hooks paired with proof and putting concrete service conditions ahead of internal meta-reasoning), and CI unit test execution.
+## [0.7.0] - 2026-12-26
+
+### Changed
+
+- Start competitive pitches with the buyer's decision and the strongest realistic alternative. Follow comparison requirements in the brief and avoid arbitrary competitor counts or assumed scoring weights.
+- Keep one main argument in the timed talk and separate it from the full written submission. Pair memorable examples with evidence and make service conditions explicit.
+- Confirm only open choices in guided mode. Automatic drafting checks the argument and visual samples internally, preserves prior decisions and respects explicit review requests.
+
+### Added
+
+- First-read and debrief guidance for testing what an audience can recall, verify and still question.
+- Optional offline blind comparison with four fictional briefs, reversed reading order and independent verdicts. CI runs the packaging and decoding tests.
 
 ## [0.6.0] - 2026-10-24
 
