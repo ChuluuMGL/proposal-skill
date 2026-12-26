@@ -129,6 +129,7 @@ Rules:
 - Prefer direct labels over complex legends.
 - Keep flow diagrams to 3-6 major steps.
 - Keep matrices to 2x2, 3x3, or up to 5 columns unless using an appendix.
+- Repeated bottom strips, header tags and four-card summaries must carry page-specific content; see [anti-ai-redlines](anti-ai-redlines.md).
 - Use 1-1.5 pt lines for dividers and connectors.
 - Keep icon style consistent. Use text labels when platform/logo use is not authorized.
 

@@ -1,6 +1,6 @@
 # Proposal Routes
 
-Choose the route after reading [pitch-reasoning](pitch-reasoning.md). The lists below are menus of possible evidence. Use only what the specific decision and brief need. Preserve a mandated order. Hybrid briefs may require a direct answer to a named exercise and a separate argument for how to operate over time.
+Choose the route after reading [pitch-reasoning](pitch-reasoning.md). The lists below are menus of possible evidence, not a chapter template to fill in. For competitive work, settle the Big Idea and main argument in the one-page direction ([pitch-gates](pitch-gates.md) G1) before using any route. Use only what the specific decision and brief need. Preserve a mandated order. Hybrid briefs may require a direct answer to a named exercise and a separate argument for how to operate over time.
 
 A useful sequence follows the buyer’s next doubt. If two products have different proof available, show how the communication changes. If the real choice is between two investments, compare them on the same evidence and cost basis. If the brief specifies a broken step, show the replacement in use before introducing a system. A fixed chapter count or a repeated problem/solution label is optional.
 

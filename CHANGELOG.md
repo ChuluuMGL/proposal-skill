@@ -7,6 +7,23 @@ reconstructed from git history (`skill.json` version bumps and existing tags).
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-26
+
+### Added
+
+- `references/pitch-gates.md`: hard gates G0–G6 for competitive pitches — inherent-lost-points and pricing risk, a business-owner-confirmed one-page direction before storyboards/H5/polished slides, T-5 external review of a ≤15-page skeleton, anti-AI red team, three-way consistency, stage-deck control, and T-2 timed human rehearsal.
+- `references/anti-ai-redlines.md`: veto items for repeated formula strips, repeated capability tags, buzzword four-card summaries, brand-swap failures, plastic AI people and off-audience literal-association topics.
+- `references/written-bid-readability.md`: written technical bids avoid text walls, never cite pages outside the file, leave no internal working IDs, and match the stage talk.
+- `templates/pitch/`: pricing-risk table, one-page direction, consistency matrix, and red-team/rehearsal record.
+
+### Changed
+
+- `SKILL.md`: replaced “working checks, not mandatory … approval rounds” with `[HARD GATE]` stop conditions for competitive work; cosmetic edits, conversion and file audits remain exempt.
+- Stage/written separation, single spine, and AI-image use are tightened in `quality-check.md`; AI simulated judge scores are prohibited.
+- `layout-rhythm.md` and `visual-system.md`: conclusion strips and 2x2 layouts must carry page-specific content and are not used for repeated formula strips or buzzword summaries.
+- `argument-traceability.md` adds the reverse check from strategy platforms/actions to schedule and itemized quote, and flags key conversion actions placed outside the contract.
+- `brief-compliance.md` adds the inherent-lost-points and pricing-risk check.
+
 ## [0.7.0] - 2026-12-26
 
 ### Changed

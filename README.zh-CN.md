@@ -8,11 +8,19 @@
 中文 | [English](./README.md)
 
 [![Skill](https://img.shields.io/badge/AI%20Skill-proposal-0E5E43)](./SKILL.md)
-[![Version](https://img.shields.io/badge/version-0.7.0-green)](./skill.json)
+[![Version](https://img.shields.io/badge/version-0.8.0-green)](./skill.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](./LICENSE)
 [![QA](https://img.shields.io/badge/QA-audited%20deck-0E5E43)](./scripts/audit_proposal_pptx.py)
 [![Workflow](https://img.shields.io/badge/workflow-stage--gated-purple)](./references/workflow.md)
 [![by Chuluu](https://img.shields.io/badge/by-Chuluu-0E5E43)](https://github.com/ChuluuMGL)
+
+### 0.8.0 新增能力
+
+- [比稿硬门禁](references/pitch-gates.md)：比稿任务在进入分镜、H5、样片或精修页之前，必须先由业务负责人确认一页纸方向（真实一线痛点、换竞品不能用的 Big Idea、预算集中抓手、商业破局逻辑）。T-5 天外部对焦、T-2 天真人卡表试讲未完成时，不得写成“可封箱”。
+- [去 AI 味红线](references/anti-ai-redlines.md)：禁止批量“解决 → 传递”公式底栏、反复贴能力标签、黑话四宫格总结和塑料感 AI 人物主视觉；核心主张换品牌仍成立即不通过。
+- [书面技术标可读性](references/written-bid-readability.md)：策略和数据章节不做文字墙，不引用本文件之外的页码，不残留内部编号，书面标书与讲标口径一致。
+- 讲标控页：10–15 分钟现场讲标的上台稿为 20–25 页，策略、大创意、转化路径与 KPI 约占 60%，核心亮点前置到前 3 页，单点创意和分镜退入附录点播包。
+- 禁止 AI 模拟评委打分，AI 复核只做反方红队。口径闭环核对策略、排期与分项报价；报价前把先天缺分和对接人评价放在同一张[报价风控表](templates/pitch/score-price-risk.md)里测算。
 
 ### 0.7.0 新增能力
 
@@ -219,6 +227,10 @@ python3 scripts/audit_proposal_pptx.py assets/minimal-proposal-template.pptx --t
 | [`references/runtime-compatibility.md`](./references/runtime-compatibility.md) | Agent 兼容性、PPTX 后端要求和降级路径。 |
 | [`references/quality-check.md`](./references/quality-check.md) | 交付前 QA 清单和常见失败模式。 |
 | [`references/pitch-reasoning.md`](./references/pitch-reasoning.md) | 比稿读题、客户证据、试讲与复盘。 |
+| [`references/pitch-gates.md`](./references/pitch-gates.md) | 比稿硬门禁 G0–G6：报价风控、一页纸方向、T-5 对焦、红队、口径闭环、讲标控页、T-2 真人试讲。 |
+| [`references/anti-ai-redlines.md`](./references/anti-ai-redlines.md) | 去 AI 味红线清单与红队提问。 |
+| [`references/written-bid-readability.md`](./references/written-bid-readability.md) | 书面技术标可读性与口径一致规范。 |
+| [`templates/pitch/`](./templates/pitch/README.md) | 报价风控表、一页纸方向、口径闭环表、红队与试讲记录模板。 |
 | [`examples/pitch-review/README.md`](./examples/pitch-review/README.md) | 两稿盲评方法与使用范围。 |
 | [`examples/pitch-review/briefs.json`](./examples/pitch-review/briefs.json) | 四道虚构简报。 |
 | [`examples/pitch-review/task.txt`](./examples/pitch-review/task.txt) | 独立写稿要求。 |
@@ -396,5 +408,5 @@ MIT. Copyright (c) 2026 Chuluu.
     "name": "Chuluu",
     "url": "https://github.com/ChuluuMGL"
   },
-  "softwareVersion": "0.7.0"
+  "softwareVersion": "0.8.0"
 } -->

@@ -298,6 +298,8 @@ Gate rules:
 - Do not start drawing slides until chart/table rules and image behavior are explicit.
 - In auto mode, include a concise version of the visual system card in the script or final package notes.
 
+For competitive pitches, [pitch-gates](pitch-gates.md) G1 applies here: do not proceed to storyboards, H5, samples or slide copy for polished pages until the business owner has confirmed the one-page direction. Run G0 before quoting.
+
 ## Stage 3: Slide Copy Draft
 
 Write slide-level copy from the approved blueprint.
@@ -361,7 +363,7 @@ The script should make the presenter's reasoning explicit, while the slide remai
 
 ## Stage 6: Final QA and Handoff
 
-Run `quality-check.md` before final response.
+Run `quality-check.md` before final response. For competitive pitches, report the status of gates G0–G6 and the red-team issue list; do not report AI simulated judge scores.
 
 For brief or tender responses, run [brief-compliance](brief-compliance.md) against actual evidence. Keep the map internal unless required or requested. Report live understanding separately from document coverage.
 

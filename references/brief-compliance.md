@@ -20,6 +20,10 @@ Rules:
 - One requirement per row; split compound requirements (`X 且 Y` → two rows).
 - If a requirement is ambiguous or unverifiable, mark it `待确认` and keep going — do not invent an interpretation.
 
+## Inherent lost points and pricing risk
+
+At kickoff and before quoting, list eligibility, disqualifier and evidence-scored items (for example a completed project contract plus invoice and process photos from a specific industry and period). For each, record whether we can prove it and the points lost if not. Put inherent lost points, price-score rules, possible benchmark-price recalculation and the contact's real assessment of the plan in one pricing-risk table ([template](../templates/pitch/score-price-risk.md), gate G0 in [pitch-gates](pitch-gates.md)). Do not recommend a top-of-range quote when we carry an inherent gap and the contact has warned or rated the plan poorly; give a range and let the user decide.
+
 ## Test the actual exercise
 
 For each distinguishing criterion, check the required action, time, conditions, and who verifies the input and result. Ask a reviewer to change the input. Can the buyer tell a correct result from an incorrect one without relying on a label the vendor invented? Distinguish a live check, a recorded run and a simulation. If a required precondition is missing, show the narrower demonstration honestly and identify the remaining gap.

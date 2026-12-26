@@ -30,6 +30,8 @@ Keep these findings separate and state the exact inspection scope. Use the templ
 - Strongest alternative and evidence for preferring this choice:
 - Written coverage vs live proof:
 - Listener test (human / simulated first read / self-check / not run), version, unaided takeaway and doubt:
+- Pitch hard gates G0–G6 status (passed / failed / untested / downgrade accepted by user), for competitive work:
+- Red-team issue list (no AI simulated judge scores):
 - Estimated duration vs actual rehearsal, playback and Q&A:
 - Remaining commercial exceptions:
 

@@ -16,6 +16,9 @@ Check both directions:
 - Every proposed service has a client need or explicit requirement; remove unmotivated upsells.
 - Every case explains what is transferable, not merely who commissioned it.
 - Every quoted scope item matches deliverables and schedule; changes propagate to totals, package pricing, appendices and speaker script.
+- Reverse check: every platform, action, benefit or tool named in strategy, highlight or platform-role pages appears in the schedule with timing and quantity, and in the itemized quote with quantity and price, or is marked as client-provided. A platform claimed in strategy with zero delivery is a contradiction to fix.
+- If a conversion or business action the client cares most about is placed in “contract-external suggestions” or “not assessed”, flag it as high risk and ask the user whether to bring it into scope.
+- Written submission, stage deck, script and quote use the same numbers, quantities, periods and commitments, and describe production methods consistently.
 - Do not equate delivery acceptance with revenue, ranking, search inclusion, or other outcomes outside the team's control.
 
 ## Example: turn company capability into customer questions

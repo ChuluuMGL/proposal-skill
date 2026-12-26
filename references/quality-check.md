@@ -35,13 +35,27 @@ For competitive work use [pitch-reasoning](pitch-reasoning.md). Do not certify a
 
 
 - [ ] [BLOCKER] The core recommendation is understandable without the slogan or taxonomy.
-- [ ] Body slides follow one clear primary spine; secondary taxonomies (capability tags, task ratios, channel matrices) stay in an overview table or appendix rather than cross-tagging body pages.
-- [ ] For timed live pitches under a formal tender, the stage deck is separated from the full written compliance pack so the talk stays comprehensible within time.
+- [ ] [BLOCKER] Body slides follow one clear primary spine; secondary taxonomies (capability tags, task ratios, channel matrices) stay in an overview table or appendix rather than cross-tagging body pages.
+- [ ] [BLOCKER] For timed live pitches under a formal tender, the stage deck is separated from the full written compliance pack so the talk stays comprehensible within time.
 - [ ] [BLOCKER] The deck starts from the client's problem or decision criteria, not the vendor's service list.
 - [ ] [BLOCKER] The main talk fits the available time, including demonstrations. Label estimates separately.
 - [ ] Each chapter advances the commercial argument.
 - [ ] The closing page returns to the opening thesis or cooperation promise.
 - [ ] The chosen route fits the brief and any mandatory order.
+
+## 1A. Competitive Pitch Hard Gates
+
+For competitive pitches, tenders and live presentations, run [pitch-gates](pitch-gates.md). Unchecked `[HARD GATE]` items block moving to the next stage and block “可封箱” / client-ready status unless the user knowingly accepts the downgrade.
+
+- [ ] [HARD GATE] G0: eligibility, disqualifier and evidence-scored items are listed with our ability to prove them; inherent lost points, price-score rules and the contact's real assessment of the plan are calculated in one pricing-risk table before quoting. No top-of-range quote against an inherent gap plus an external warning without flagging it to the user.
+- [ ] [HARD GATE] G1: before storyboards, H5, samples or polished slides, the one-page direction (front-line pain point with source, Big Idea a competitor could not use, budget lever, commercial breakthrough logic) is confirmed by the business owner, with name/time/version recorded.
+- [ ] [HARD GATE] G2: by T-5, a skeleton of no more than 15 pages was reviewed with an intermediary, client contact or experienced outsider; otherwise marked untested and not locked.
+- [ ] [HARD GATE] G3: [anti-AI redlines](anti-ai-redlines.md) pass: no repeated “解决：… → 传递：…” strips, no repeated capability tags, no buzzword four-card summaries, brand-swap test passed for the core claim, no plastic AI people as key visuals, no literal-association topics unrelated to the target buyer.
+- [ ] [HARD GATE] G4: every platform, action, benefit or tool named in strategy or highlight pages has matching schedule quantity and itemized quote (or is marked client-provided); key conversion actions are not pushed outside the contract without the user's decision; written bid, stage deck, script and quote agree.
+- [ ] [HARD GATE] G4 (written bid): [written bid readability](written-bid-readability.md) passes: no text walls in strategy/data chapters, conclusion-style subheadings, key claims visualized, no references to pages outside this file, no internal working IDs (`G12`, `W17`, `V01`, `TODO`), written bid and stage talk describe the same facts (including production method such as AI generation).
+- [ ] [HARD GATE] G5: 10–15 minute live talk uses 20–25 stage pages, at least 25 seconds per page, one viewpoint title per page; strategy, Big Idea, conversion path and KPI take about 60% of stage pages; core highlights appear within the first 3 pages; single creatives, storyboards and H5 are in the appendix or on-demand pack; one locked stage script and file, and screen content matches the spoken focus.
+- [ ] [HARD GATE] G6: by T-2, at least one timed human rehearsal of the locked stage version; otherwise status is “试讲未测” and not “可封箱”.
+- [ ] [BLOCKER] No AI simulated judge scores, totals or score rates are produced or used as delivery evidence. AI review outputs a red-team issue list only.
 
 ## 2. Per-Slide Gate
 
@@ -63,6 +77,7 @@ Check every slide:
 - [ ] Benchmark pages extract transferable methods, not only visual examples.
 - [ ] Case pages explain relevance and transfer, not only credentials.
 - [ ] AI-generated visuals are marked as conceptual when they are not real proof.
+- [ ] Plastic-looking AI people or scenes are not used as creative key visuals, covers or case images.
 - [ ] Sensitive customer examples are not used in reusable/public skill assets.
 
 ## 4. Visual And Layout Gate

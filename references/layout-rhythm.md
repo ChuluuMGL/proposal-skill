@@ -60,7 +60,7 @@ Use the full content field deliberately.
 - In two-column pages, neither column should carry more than roughly 65% of the visual weight unless the other side has a strong visual anchor.
 - If the lower 25-30% is empty, either:
   - expand/rebalance the proof object,
-  - add a conclusion strip,
+  - add a conclusion strip only when it states this page's own conclusion or evidence; never repeat one formula sentence (such as “解决：… → 传递：…”) as a bottom strip across pages,
   - move supporting notes into a side column,
   - convert the page to a deliberate breathing slide,
   - or split/rewrite the slide.
@@ -161,11 +161,11 @@ Choose a recipe before drawing.
 | `hero-thesis` | Winning thesis, big idea, key recommendation | Large title or statement + one compact proof row / next-step cue. |
 | `section-reset` | Chapter opening | Full-bleed or dark/quiet band + one line + 2-3 keywords. |
 | `two-column-proof` | Brief interpretation, benchmark learning, risk explanation | 55/45 or 60/40 split with table/list on one side and implication/callout on the other. |
-| `balanced-2x2` | Decision standards, criteria, role split | Four equal cells occupying most of the content field. |
+| `balanced-2x2` | Decision standards, criteria, role split | Four equal cells occupying most of the content field. Not for highlight, summary or creative pages; never fill the four cells with abstract buzzwords (see `anti-ai-redlines.md`). |
 | `timeline-band` | Roadmap, monthly rhythm, launch sequence | Horizontal or vertical timeline spanning the width/height with phase cards distributed evenly. |
 | `table-plus-insight` | Budget, KPI, coverage check | Table takes 60-70%; insight callout or decision line takes the remaining field. |
 | `proof-gallery` | Screenshots, samples, cases | 2-4 media frames with direct labels and a takeaway column. |
-| `system-map` | Strategy architecture, closed loop, operating model | Diagram centered in the field with a concise conclusion strip. |
+| `system-map` | Strategy architecture, closed loop, operating model | Diagram centered in the field with one concise, page-specific conclusion. |
 | `quote-or-manifesto` | Transition, creative idea, closing | One strong sentence, oversized type, minimal support. |
 
 ## Missing Evidence Handling

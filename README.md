@@ -8,11 +8,19 @@
 [Simplified Chinese](./README.zh-CN.md) | English
 
 [![Skill](https://img.shields.io/badge/AI%20Skill-proposal-0E5E43)](./SKILL.md)
-[![Version](https://img.shields.io/badge/version-0.7.0-green)](./skill.json)
+[![Version](https://img.shields.io/badge/version-0.8.0-green)](./skill.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](./LICENSE)
 [![QA](https://img.shields.io/badge/QA-audited%20deck-0E5E43)](./scripts/audit_proposal_pptx.py)
 [![Workflow](https://img.shields.io/badge/workflow-stage--gated-purple)](./references/workflow.md)
 [![by Chuluu](https://img.shields.io/badge/by-Chuluu-0E5E43)](https://github.com/ChuluuMGL)
+
+### New in 0.8.0
+
+- [Pitch hard gates](references/pitch-gates.md): before storyboards, H5, samples or polished slides, the business owner confirms a one-page direction (front-line pain point, a Big Idea a competitor could not use, the budget lever and the commercial breakthrough logic). Without the T-5 external review and the T-2 timed human rehearsal, the work is not labeled ready to seal.
+- [Anti-AI redlines](references/anti-ai-redlines.md): no repeated “problem → message” formula strips, repeated capability tags, buzzword four-card summaries or plastic AI people as key visuals; a core claim that survives a brand swap fails.
+- [Written bid readability](references/written-bid-readability.md): no text walls in strategy or data chapters, no references to pages outside the file, no internal working IDs, and the written bid and stage talk state the same facts.
+- Stage deck control: a 10–15 minute live talk uses 20–25 pages; strategy, Big Idea, conversion path and KPI take about 60%; core highlights appear within the first 3 pages; single creatives and storyboards move to an appendix or on-demand pack.
+- No AI simulated judge scores; AI review acts only as an opposing red team. Check strategy, schedule and itemized quote together, and weigh inherent lost points with the contact's assessment in one [pricing-risk table](templates/pitch/score-price-risk.md) before quoting.
 
 ### New in 0.7.0
 
@@ -219,6 +227,10 @@ See [`references/proposal-routes.md`](./references/proposal-routes.md) for the f
 | [`references/runtime-compatibility.md`](./references/runtime-compatibility.md) | Agent compatibility, PPTX backend requirements, and fallback modes. |
 | [`references/quality-check.md`](./references/quality-check.md) | Final QA checklist and common failure modes. |
 | [`references/pitch-reasoning.md`](./references/pitch-reasoning.md) | Pitch decisions, evidence, rehearsal and debrief (Chinese). |
+| [`references/pitch-gates.md`](./references/pitch-gates.md) | Hard gates G0–G6 for competitive pitches (Chinese). |
+| [`references/anti-ai-redlines.md`](./references/anti-ai-redlines.md) | Anti-AI-tone redlines and red-team questions (Chinese). |
+| [`references/written-bid-readability.md`](./references/written-bid-readability.md) | Written technical bid readability and consistency (Chinese). |
+| [`templates/pitch/`](./templates/pitch/README.md) | Pricing-risk, one-page direction, consistency and red-team/rehearsal templates. |
 | [`examples/pitch-review/README.md`](./examples/pitch-review/README.md) | Offline comparison protocol and limits. |
 | [`examples/pitch-review/briefs.json`](./examples/pitch-review/briefs.json) | Four fictional briefs in Chinese. |
 | [`examples/pitch-review/task.txt`](./examples/pitch-review/task.txt) | Independent writer instructions. |
@@ -396,5 +408,5 @@ MIT. Copyright (c) 2026 Chuluu.
     "name": "Chuluu",
     "url": "https://github.com/ChuluuMGL"
   },
-  "softwareVersion": "0.7.0"
+  "softwareVersion": "0.8.0"
 } -->
